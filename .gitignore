@@ -1,0 +1,11 @@
+# Global Git Ignore
+node_modules/
+.env
+.env.local
+.DS_Store
+*.log
+
+# Frameworks usually have their own .gitignore files, but this acts as a safety net.
+
+# Secrets
+firebase-service-account.json
